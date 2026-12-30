@@ -48,8 +48,7 @@ import Sale_BabyProduct05 from '../images/main/sale_baby_img05.jpg';
 import Sale_BabyProduct06 from '../images/main/sale_baby_img06.jpg';
 import Sale_BabyProduct07 from '../images/main/sale_baby_img07.jpg';
 import Sale_BabyProduct08 from '../images/main/sale_baby_img08.jpg';
-import {shippingBadge} from "../Common/shopData";
-import React from "react";
+
 
 export const SALE_ICONS = {
   rocket: RoketDelivery,
